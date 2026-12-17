@@ -8,9 +8,25 @@
 请用 SLD prd 检查支付失败后的恢复路径，先列出影响主流程的疑问。
 ```
 
+## 如何运转
+
+```text
+SLD → 判断交付物
+       ├── 需求或原型 → 本库 SKILL.md → 按需读取 references/
+       │                                   ├── 只评审 → 问题与依据
+       │                                   └── 制作 → 需求板或文档 → 验收
+       └── 正式 UI → 独立设计库
+```
+
 ## English
 
 This skill supports requirements analysis, review and annotated prototypes. Start with [SKILL.md](SKILL.md) and follow its links to the relevant [guides](references/). The guides are in Chinese. Use it directly or select `prd` in the [SLD plugin](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin). Production UI design follows a separate workflow.
+
+```text
+SLD → Identify the deliverable
+       ├── PRD or prototype → SKILL.md → relevant guides → review or create and verify
+       └── Production UI → independent design library
+```
 
 ## 授权 / License
 
