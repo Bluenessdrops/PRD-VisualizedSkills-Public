@@ -1,5 +1,7 @@
 # PRD Visualized Skills
 
+本库维护公开需求规则、通用方法和脱敏示例。真实需求、业务数据、原始截图、阶段复盘及任务断点只存入获准的私有工作区。归纳时核实适用条件、剔除内部标识，审查后再发布通用方法。
+
 一套用于需求分析、需求评审和图文连线原型的 Skill。可以单独使用，也可通过 [SLD 插件](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin) 的 `prd` 模式使用。
 
 从 [SKILL.md](SKILL.md) 开始，按照交付目标选读 [references](references/) 中的指南。需求板优先保证业务条件、状态差异和异常分支清楚可查。正式 UI 的视觉规范由设计流程独立处理。
