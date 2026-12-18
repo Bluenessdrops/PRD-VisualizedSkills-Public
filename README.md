@@ -35,3 +35,9 @@ Copyright © 2026 Bluenessdrops
 本仓库的 Skill、指南和文档按 [GNU 通用公共许可证第 3 版](LICENSE)（仅此版本，`GPL-3.0-only`）授权。对外分发受该协议覆盖的修改版时，须保留授权和版权声明，标明修改及日期，并按 GPLv3 授权和提供相应源码。单纯使用或内部修改无需公开发布。详见许可证全文。
 
 The skill, guides and documentation are licensed under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`). You may redistribute and modify them under those terms. They are distributed without any warranty, including the implied warranties of merchantability or fitness for a particular purpose.
+
+## 增量修订与深度问询 / Incremental review and interview
+
+新需求有业务分歧时先查已有决定，再按[问题依赖](references/09-需求深度问询.md)追问。只做评审时先给关键结论。已有稿件按[影响范围](references/08-需求执行效率与增量修订.md)修订。无需额外安装问询插件。
+
+For new requirements, resolve decisions in dependency order. For reviews, surface blockers first. For edits, preserve stable IDs and trace the affected rules. No separate interview plugin is required.
