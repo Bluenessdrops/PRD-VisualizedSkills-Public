@@ -1,5 +1,7 @@
 # PRD Visualized Skills
 
+**简体中文** · [English](README.en.md)
+
 本库维护公开需求规则、通用方法和脱敏示例。真实需求、业务数据、原始截图、阶段复盘及任务断点只存入获准的私有工作区。归纳时核实适用条件、剔除内部标识，审查后再发布通用方法。
 
 一套用于需求分析、需求评审和图文连线原型的 Skill。可以单独使用，也可通过 [SLD 插件](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin) 的 `prd` 模式使用。
@@ -20,26 +22,20 @@ SLD → 判断交付物
        └── 正式 UI → 独立设计库
 ```
 
-## English
+## 增量修订与深度问询
 
-This skill supports requirements analysis, review and annotated prototypes. Start with [SKILL.md](SKILL.md) and follow its links to the relevant [guides](references/). The guides are in Chinese. Use it directly or select `prd` in the [SLD plugin](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin). Production UI design follows a separate workflow.
+新需求有业务分歧时先查已有决定，再按[问题依赖](references/09-需求深度问询.md)追问。只做评审时先给关键结论。已有稿件按[影响范围](references/08-需求执行效率与增量修订.md)修订。无需额外安装问询插件。
 
-```text
-SLD → Identify the deliverable
-       ├── PRD or prototype → SKILL.md → relevant guides → review or create and verify
-       └── Production UI → independent design library
-```
+## 用 SLD 处理需求与原型
 
-## 授权 / License
+用 `@sld prd` 开始制作，`@sld prd upd` 修改已有稿件。按设计稿回填原型也走这条流程。`@sld handoff` 整理交接，`@sld resume` 恢复任务。在支持这些功能的 [SLD 客户端](https://github.com/Bluenessdrops/SelfLearningDesign-Plugin)中，`@sld review` 原位更新复盘卡，`@sld learn 03` 从问题 03 提炼经验。个人副本写回原平台，无可写平台时可选目录保存 Markdown。
+
+公开分享默认关闭。首次可选「仅自己保留」或「同意帮助改进SLD」。指令帮助和授权提供简体中文及英语。SLD 不会擅自读取私人资料，反馈中不含原稿或对话。授权后分享的运行信息、[复盘统计](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/prd/review)和[脱敏经验](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/prd/learn)用于改进 SLD，你和其他人都能查看。`@sld feedback off` 停止后续分享，已公开的内容会保留。
+
+社区投稿只供评估。只有经过维护者审核、正式采纳并发布到本库的方法才会影响制作流程。
+
+## 授权
 
 Copyright © 2026 Bluenessdrops
 
 本仓库的 Skill、指南和文档按 [GNU 通用公共许可证第 3 版](LICENSE)（仅此版本，`GPL-3.0-only`）授权。对外分发受该协议覆盖的修改版时，须保留授权和版权声明，标明修改及日期，并按 GPLv3 授权和提供相应源码。单纯使用或内部修改无需公开发布。详见许可证全文。
-
-The skill, guides and documentation are licensed under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`). You may redistribute and modify them under those terms. They are distributed without any warranty, including the implied warranties of merchantability or fitness for a particular purpose.
-
-## 增量修订与深度问询 / Incremental review and interview
-
-新需求有业务分歧时先查已有决定，再按[问题依赖](references/09-需求深度问询.md)追问。只做评审时先给关键结论。已有稿件按[影响范围](references/08-需求执行效率与增量修订.md)修订。无需额外安装问询插件。
-
-For new requirements, resolve decisions in dependency order. For reviews, surface blockers first. For edits, preserve stable IDs and trace the affected rules. No separate interview plugin is required.
