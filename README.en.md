@@ -36,4 +36,4 @@ Only methods reviewed and adopted by the maintainer and published in this librar
 
 Copyright © 2026 Bluenessdrops
 
-The skill, guides and documentation are licensed under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`). You may redistribute and modify them under those terms. They are distributed without any warranty, including the implied warranties of merchantability or fitness for a particular purpose.
+The skill, guides and documentation are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE) (`CC-BY-NC-4.0`). Permitted strictly for personal study, research, and other **noncommercial purposes** with proper attribution; **any commercial use is prohibited** (including internal business use by commercial organizations). They are provided without warranty of any kind.
