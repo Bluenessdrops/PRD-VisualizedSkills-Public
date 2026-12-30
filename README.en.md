@@ -26,13 +26,13 @@ Check existing decisions before asking about unresolved business rules. Follow [
 
 ## Using SLD for requirements and prototypes
 
-[Install SLD 0.18.0 or switch sources](https://github.com/Bluenessdrops/SLD-Plugin/blob/main/README.en.md#codex). Use `@sld update` to check the version and `@sld help` for commands. Send `@sld` to choose design, requirements or help. Review hooks in Codex if prompted. Follow the instructions for your own client.
+[Install SLD 0.18.1 or switch sources](https://github.com/Bluenessdrops/SLD-Plugin/blob/main/README.en.md#codex). Use `@sld update` to check the version and `@sld help` for commands. Send `@sld` to choose design, requirements or help. Review hooks in Codex if prompted. Follow the instructions for your own client.
 
 Use `@sld prd` to describe the goal. Start with the main flow and a low-fidelity prototype. Confirm revisions in rounds. Follow-up questions are on by default and stop when requested. Use the [design library](https://github.com/Bluenessdrops/SelfLearningDesign-Public/blob/main/README.en.md) for production UI.
 
 Save progress with `@sld hf`. Use `@sld res` to review open items, changes and handoff details. Run `@sld rev` to review work and `@sld learn` to propose lessons. When finished, use `@sld arc` to archive and `@sld list arc` to browse.
 
-This library publishes reviewed methods only. Keep personal reviews and project materials locally or in an authorized private workspace. Live community submissions are disabled in 0.18.0. Use `@sld feedback status` to check availability.
+This library publishes reviewed methods only. Keep personal reviews and project materials locally or in an authorized private workspace. Live community submissions are disabled in 0.18.1. Use `@sld feedback status` to check availability.
 
 ## License
 

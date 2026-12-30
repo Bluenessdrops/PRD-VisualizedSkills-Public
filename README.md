@@ -28,13 +28,13 @@ SLD → 判断交付物
 
 ## 用 SLD 处理需求与原型
 
-[SLD 0.18.0 安装与换源](https://github.com/Bluenessdrops/SLD-Plugin#codex) · `@sld update` 查询版本 · `@sld help` 浏览功能。首次只输入 `@sld` 可选择设计、需求或帮助。Codex 若提示钩子待审阅，请在 Hooks 中自行核对。其他客户端按各自安装说明操作。
+[SLD 0.18.1 安装与换源](https://github.com/Bluenessdrops/SLD-Plugin#codex) · `@sld update` 查询版本 · `@sld help` 浏览功能。首次只输入 `@sld` 可选择设计、需求或帮助。Codex 若提示钩子待审阅，请在 Hooks 中自行核对。其他客户端按各自安装说明操作。
 
 用 `@sld prd` 描述目标。新产品先讨论主流程，确定方向后绘制低保真原型。已有原型按轮确认后集中修改。追问默认开启，用户可随时停止。正式 UI 制作请使用[设计规范库](https://github.com/Bluenessdrops/SelfLearningDesign-Public)。
 
 `@sld hf` 保存当前进度，`@sld res` 先查未完成项、变更和交接。`@sld rev` 复盘，`@sld learn` 提炼候选经验。确认收尾后再用 `@sld arc` 归档，通过 `@sld list arc` 浏览归档。
 
-本库只发布经审核的通用方法。项目材料和个人复盘留在本机或已授权的私有工作区。0.18.0 未启用真实社区反馈上传。查看 `@sld feedback status` 可核对服务状态。
+本库只发布经审核的通用方法。项目材料和个人复盘留在本机或已授权的私有工作区。0.18.1 未启用真实社区反馈上传。查看 `@sld feedback status` 可核对服务状态。
 
 ## 授权
 
