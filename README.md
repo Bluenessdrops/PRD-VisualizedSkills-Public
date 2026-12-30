@@ -28,11 +28,13 @@ SLD → 判断交付物
 
 ## 用 SLD 处理需求与原型
 
-用 `@sld prd` 开始制作，`@sld prd upd` 修改已有稿件。按设计稿回填原型也走这条流程。`@sld handoff` 整理交接，`@sld resume` 恢复任务。在支持这些功能的 [SLD 客户端](https://github.com/Bluenessdrops/SLD-Plugin)中，`@sld review` 原位更新复盘卡，`@sld learn 03` 从问题 03 提炼经验。个人副本写回原平台，无可写平台时可选目录保存 Markdown。
+[SLD 0.18.0 安装与换源](https://github.com/Bluenessdrops/SLD-Plugin#codex) · `@sld update` 查询版本 · `@sld help` 浏览功能。首次只输入 `@sld` 可选择设计、需求或帮助。Codex 若提示钩子待审阅，请在 Hooks 中自行核对。其他客户端按各自安装说明操作。
 
-公开分享默认关闭。首次可选「仅自己保留」或「同意帮助改进SLD」。指令帮助和授权提供简体中文及英语。SLD 不会擅自读取私人资料，反馈中不含原稿或对话。授权后分享的运行信息、[复盘统计](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/prd/review)和[脱敏经验](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/prd/learn)用于改进 SLD，你和其他人都能查看。`@sld feedback off` 停止后续分享，已公开的内容会保留。
+用 `@sld prd` 描述目标。新产品先讨论主流程，确定方向后绘制低保真原型。已有原型按轮确认后集中修改。追问默认开启，用户可随时停止。正式 UI 制作请使用[设计规范库](https://github.com/Bluenessdrops/SelfLearningDesign-Public)。
 
-社区投稿只供评估。只有经过维护者审核、正式采纳并发布到本库的方法才会影响制作流程。
+`@sld hf` 保存当前进度，`@sld res` 先查未完成项、变更和交接。`@sld rev` 复盘，`@sld learn` 提炼候选经验。确认收尾后再用 `@sld arc` 归档，通过 `@sld list arc` 浏览归档。
+
+本库只发布经审核的通用方法。项目材料和个人复盘留在本机或已授权的私有工作区。0.18.0 未启用真实社区反馈上传。查看 `@sld feedback status` 可核对服务状态。
 
 ## 授权
 

@@ -26,11 +26,13 @@ Check existing decisions before asking about unresolved business rules. Follow [
 
 ## Using SLD for requirements and prototypes
 
-Use `@sld prd` to start or `@sld prd upd` to revise an existing deliverable. Updating a prototype from a UI design belongs in this workflow. `@sld handoff` prepares a handoff and `@sld resume` resumes work. In compatible [SLD clients](https://github.com/Bluenessdrops/SLD-Plugin/blob/main/README.en.md), `@sld review` updates the same review card and `@sld learn 03` extracts a lesson from issue 03. Keep a personal copy on the original platform or choose a folder for Markdown.
+[Install SLD 0.18.0 or switch sources](https://github.com/Bluenessdrops/SLD-Plugin/blob/main/README.en.md#codex). Use `@sld update` to check the version and `@sld help` for commands. Send `@sld` to choose design, requirements or help. Review hooks in Codex if prompted. Follow the instructions for your own client.
 
-Sharing is optional and off by default. The first prompt offers **Keep to myself** or **I agree to help improve SLD**. Help and consent use Simplified Chinese or English. SLD won’t access private materials without permission or include the original work or conversations in feedback. Anyone, including you, can view the [review statistics](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/prd/review) and [de-identified lessons](https://github.com/Bluenessdrops/SelfLearningDesign-Feedback/tree/main/prd/learn) shared with execution details to help improve SLD. `@sld feedback off` stops future sharing. Existing posts remain public.
+Use `@sld prd` to describe the goal. Start with the main flow and a low-fidelity prototype. Confirm revisions in rounds. Follow-up questions are on by default and stop when requested. Use the [design library](https://github.com/Bluenessdrops/SelfLearningDesign-Public/blob/main/README.en.md) for production UI.
 
-Only methods reviewed and adopted by the maintainer and published in this library can affect the workflow. Community submissions never change the rules automatically.
+Save progress with `@sld hf`. Use `@sld res` to review open items, changes and handoff details. Run `@sld rev` to review work and `@sld learn` to propose lessons. When finished, use `@sld arc` to archive and `@sld list arc` to browse.
+
+This library publishes reviewed methods only. Keep personal reviews and project materials locally or in an authorized private workspace. Live community submissions are disabled in 0.18.0. Use `@sld feedback status` to check availability.
 
 ## License
 
